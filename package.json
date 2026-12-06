@@ -5,7 +5,7 @@
   "scripts": {
     "setup-firebase": "node setup-firestore.js",
     "deploy-rules": "npx --yes firebase-tools@15 deploy --only firestore:rules",
-    "start-emulators": "npx --yes firebase-tools@15 emulators:start",
+    "start-emulators": "node init && npx --yes firebase-tools@15 emulators:start",
     "login": "npx --yes firebase-tools@15 login",
     "init": "npx --yes firebase-tools@15 init"
   },
