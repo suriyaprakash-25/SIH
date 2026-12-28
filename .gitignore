@@ -119,4 +119,8 @@ build/
 .DS_Store
 Thumbs.db
 .vercel
-config.bat
+
+# environment files
+.env
+.env.*
+!.env.example
